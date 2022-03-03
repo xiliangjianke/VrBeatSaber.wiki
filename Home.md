@@ -1,4 +1,3 @@
-## Home
 
 ### Main logic
 #### How to achieve box cutting?
