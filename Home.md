@@ -9,12 +9,12 @@ Cut the square in the specified direction as much as you can!
 
 ### Main logic
 #### How to achieve box cutting?
-Box was not really be cutted, it was setted invisible when collison and show a sliced box actor with physics simulation of impulse at same time.You can also considerate to use [procedural mesh].(https://www.youtube.com/watch?v=pKgq9lDicuA)
+Box was not really be cutted, it was setted invisible when collison and show a sliced box actor with physics simulation of impulse at same time.You can also considerate to use [procedural mesh](https://www.youtube.com/watch?v=pKgq9lDicuA).
 ***
 #### How to spawn box?
 Use spawn actor node.You shoudl also prepare the location, angle, spawn item which include box, bomb and wall for box spawning.
 ***
-#### How to achieve beat detection for Spawning box?
+#### How to achieve beat detection for spawning box?
 There are ways to make it and I use the first one:
 * [AudioAnalysisTools](https://github.com/gtreshchev/AudioAnalysisTools/wiki) plugin
 
@@ -25,16 +25,14 @@ This plugin can help get beats when play sound wave, I used time interval record
 
 * [FMOD implemented class](https://github.com/Parallelcube/UE4_T-Spectrum)
 
-This project showed how to use build your own beat detection c++ class by FMOD
+This project showed how to build your own beat detection c++ class by [FMOD](https://www.fmod.com/) which is a opensource audio solution.
+![beatAnim](https://user-images.githubusercontent.com/42806831/156485420-81541aca-55ce-4e76-8729-30b9bf446b11.gif)
 
+The advantage of this way is you can define beat intensity by modify sourece code:
+![image](https://user-images.githubusercontent.com/42806831/156484572-e55c1d9c-98fe-4f08-aa26-da68be803116.png)
 
-### Blueprint composition
-There are five main actor blueprints:
-* BP_Box
+#### How to build the scene?
+Well, The model and animation of scene was not build by myself, I got it from [here](https://pan.baidu.com/s/1-9vdREy4aM9WeJ02GrzMpQ) and extraction code is ieqr which was generated form this [tutorial](https://www.bilibili.com/video/BV1fJ411J7vP?spm_id_from=333.1007.top_right_bar_window_history.content.click).
 
-1. Box animation which was achieved by timeline for initial speeding , bouncing ground and changing angel.
-2. Fire box cutting event defined in BP_Scoring includ ComboSuccess and ComboFailed.
-***
-* 
 
 
